@@ -1,12 +1,13 @@
 <div align="center">
   <img src="./im_here_banner4.png" width="1600" alt="Blue Duck" />
-  
   <h3>Just a software engineer in Taiwan trying to survive,<br/>chasing big dreams through half-finished side projects.</h3>
   <p>只是個在台灣努力活著的軟體工程師，靠著一堆做到一半的 side projects 追著不切實際的大夢。</p>
-
   <p>
     <a href="https://larry369.github.io/">
       <img src="https://img.shields.io/badge/Portfolio-larry369.github.io-000000?style=flat-square&logo=githubpages&logoColor=white" />
+    </a>
+    <a href="https://open-vsx.org/namespace/lazybones">
+      <img src="https://shields.io" />
     </a>
   </p>
 </div>
