@@ -3,12 +3,12 @@
   <h3>Live well in this moment, be as kind as you can,<br/>and never wait for "later" to love, because there is no time.</h3>
   <p>好好活在當下，盡力保持善良，別等「以後」才去愛，因為時間從不等人。</p>
   <p>
-    <a href="https://github.io">
-      <img src="https://shields.io" />
+    <a href="https://larry369.github.io/">
+      <img src="https://img.shields.io/badge/Portfolio-larry369.github.io-000000?style=flat-square&logo=githubpages&logoColor=white" />
     </a>
     <br/>
-    <a href="https://open-vsx.org">
-      <img src="https://shields.io" />
+    <a href="https://open-vsx.org/namespace/lazybones">
+      <img src="https://img.shields.io/badge/Open_VSX-lazybones-a60ee5?style=flat-square&logo=eclipseide&logoColor=white" />
     </a>
   </p>
 </div>
