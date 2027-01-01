@@ -1,7 +1,6 @@
 <div align="center">
   <img src="./im_here_banner5.png" width="1600" alt="Blue Duck" />
   <h3>Live well in this moment, be as kind as you can,<br/>and never wait for "later" to love, because there is no time.</h3>
-  <p>好好活在當下，盡力保持善良，別等「以後」才去愛，因為時間從不等人。</p>
   <p>
     <a href="https://larry369.github.io/">
       <img src="https://img.shields.io/badge/Portfolio-larry369.github.io-000000?style=flat-square&logo=githubpages&logoColor=white" />
